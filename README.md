@@ -35,8 +35,8 @@ Note: This is an educational prototype. It does not represent real-world lake wa
 - "Documentation/" – Project report and circuit information
 
 ## 8. Tinkercad Circuit
-"View Smart Lake Pollution Detection Circuit" (PASTE_YOUR_TINKERCAD_LINK_HERE)
+"View Smart Lake Pollution Detection Circuit" (https://www.tinkercad.com/things/dK3NkpuZKAv-student-friendly?sharecode=CH_IsBqIcsVtpft_pr1kw4PUqxRKDb-e-7AU2_4KwhQ)
 
-9. Conclusion
+## 9. Conclusion
 
 This prototype demonstrates how Arduino can be used to build a basic water quality monitoring system and provides a foundation for future improvements using actual water quality sensors.
